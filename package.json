@@ -1,0 +1,39 @@
+{
+  "name": "inbox-autoresponder-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Config-driven Puppeteer inbox auto-responder for demonstration purposes.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "start:headful": "HEADFUL=1 node src/main.js",
+    "start:debug": "DEBUG=autoresponder:* HEADFUL=1 node --inspect src/main.js",
+    "format": "npx prettier -w ."
+  },
+  "keywords": [
+    "puppeteer",
+    "automation",
+    "bot",
+    "autoresponder"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "puppeteer": "^22.13.1"
+  }
+}
+
+{
+  "name": "puppeteer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
